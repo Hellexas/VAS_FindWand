@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+*test*.jpg
+*crop*.jpg
+*grid*.jpg
+*thresh*.jpg
+*pts*.jpg
+*hough*.jpg
